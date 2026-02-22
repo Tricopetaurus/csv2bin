@@ -4,7 +4,7 @@ use std::io::{Seek, SeekFrom, Write};
 use std::path::Path;
 use crate::spi::spi_event::SpiEvent;
 
-const EVENT_TIMEOUT: f64 =  0.05;
+const EVENT_TIMEOUT: f64 =  0.0001;
 
 // Be suspicious of any offset claiming to be > 32 MB.
 const MAX_OFFSET: u64 = 32 * 1024 * 1024;
